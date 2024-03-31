@@ -204,5 +204,47 @@ Admins can customize branding and interface elements to align with organizationa
 * Data redundancy and failover strategies should be implemented to minimize the risk of data loss or corruption in the event of hardware or software failures.
 
 # constrains
+1. Mobile Responsiveness:
+
+The platform should be optimized for mobile devices, ensuring that it displays and functions properly on smartphones and tablets.
+
+
+2. Maximum File Upload Size:
+
+There may be a constraint on the maximum file size allowed for resume and document uploads, determined by server configurations or platform settings.
+
+
+3. Job Relevance:
+
+* It is assumed that job listings posted by employers are relevant to their respective industries and accurately represent the available positions.
+* Users may rely on search filters and keyword searches to find job listings that match their qualifications and preferences.
+
+
 # Assumptions
+1. Internet Connectivity:
+
+Users are assumed to have access to a stable internet connection to use the platform without interruptions.
+
+
+2. Legal Compliance:
+
+It is assumed that the platform complies with relevant laws and regulations governing data privacy, employment practices, and online commerce.
+
+
+3. Data Accuracy:
+
+It is assumed that information provided by users, such as resumes and job listings, is accurate and truthful.
+
+
+4. Feedback Reception:
+
+It is assumed that users will provide feedback on the platform's usability and functionality, helping to identify areas for improvement.
+
+
+5. Business Continuity:
+
+The platform is assumed to operate continuously, with mechanisms in place to address technical issues or disruptions promptly.
+
+
+
 # Initial Project Plan 
