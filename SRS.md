@@ -30,8 +30,48 @@ Customer Support Representatives: Customer support representatives provide assis
 
 Job Aggregators and Partners: Job aggregators and partners collaborate with the platform to integrate job listings from external sources, expand the pool of available opportunities, and enhance the platform's visibility within the job market.
 Educational Institutions and Career Centers: Educational institutions and career centers collaborate with the platform to provide students and alumni with access to internship programs, job fairs, and career development resources tailored to their academic backgrounds and career aspirations.
+
+
 # Use Cases
+1. Job Search and Application:
+
+ As a job seeker, Sarah utilizes the platform to discover relevant job listings, review job descriptions, and submit her resume and cover letter directly through the platform's application portal.
+
+
+
+2. Employer Job Posting and Candidate Management:
+
+ As an employer, John leverages the platform to post job listings, track applicant submissions, and manage candidate profiles. He reviews resumes, schedules interviews, and communicates with candidates seamlessly through the platform's messaging system.
+
+
+
+3. Freelancer Project Discovery and Proposal Submission:
+
+ As a freelancer, David uses the platform to discover project listings, read project briefs, and submit proposals outlining his expertise, portfolio, and proposed timeline and budget for the project.
+
+
+
+4. Recruitment Event Management:
+
+As an HR professional, the team utilizes the platform to organize and manage recruitment events, including registration, attendee communication, and virtual booth setup for participating companies. They monitor attendee engagement and collect resumes for follow-up.
+
+
+
+
+5.Candidate Skill Assessment and Screening:
+
+ As an employer, the hiring team utilizes the platform to administer skill assessments, review candidate performance metrics, and identify top candidates based on their coding abilities. They use the platform's scoring and feedback features to make informed hiring decisions.
+
+
+
+6. Educational Institution Partnership and Career Services:
+
+ As a career advisor, the university utilizes the platform to promote internship programs, host virtual career fairs, and provide students with access to resume-building tools and career development resources. They track student engagement and monitor internship placements through the platform's analytics dashboard.
+
 #Functional Requirements 
+
+
+
 #Quality Attributes 
 #constrains
 #Assumptions
