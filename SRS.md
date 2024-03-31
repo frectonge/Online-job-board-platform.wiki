@@ -132,6 +132,77 @@ Admins can customize branding and interface elements to align with organizationa
 
 
 # Quality Attributes 
+
+
+
+1. Usability:
+
+* The software should have an intuitive user interface, making it easy for both job seekers and employers to navigate and utilize its features effectively.
+* Clear and concise instructions should be provided throughout the platform to ensure a seamless user experience.
+
+
+
+2. Reliability:
+
+*  The platform should operate reliably without frequent downtime or disruptions, ensuring that users can access it whenever needed.
+* Robust error handling mechanisms should be in place to gracefully manage unexpected errors and prevent data loss.
+
+
+
+3.Performance:
+
+* The software should be responsive and performant, with fast loading times for job listings, search results, and application submissions.
+* Scalability should be considered to accommodate fluctuations in user traffic and ensure consistent performance under heavy loads.
+
+
+
+4. Security:
+
+* The platform should adhere to industry best practices for data security and user privacy, implementing measures such as encryption, secure authentication, and access controls.
+* User data, including personal information and confidential documents, should be protected from unauthorized access or breaches.
+
+
+
+5. Scalability:
+
+* The software architecture should be designed to scale horizontally and vertically to accommodate increasing numbers of users, job listings, and concurrent transactions.
+* Load balancing and resource provisioning strategies should be employed to distribute workloads efficiently across multiple servers or instances.
+
+
+
+6. Maintainability:
+
+* The codebase should be well-structured and modular, allowing for easy maintenance, updates, and enhancements over time.
+* Comprehensive documentation and coding standards should be followed to facilitate code reviews, debugging, and collaboration among development teams.
+
+
+
+7. Interoperability:
+
+* The platform should support interoperability with other systems and services through standard APIs and data exchange formats.
+* Integration with third-party tools, such as applicant tracking systems and payment gateways, should be seamless and well-documented.
+
+
+
+8. Accessibility:
+
+* The software should be accessible to users with disabilities, complying with accessibility standards such as WCAG (Web Content Accessibility Guidelines).
+* Features such as keyboard navigation, screen reader compatibility, and alternative text for images should be implemented to ensure inclusivity.
+
+
+
+9. Flexibility:
+
+* The platform should be flexible and configurable to accommodate varying business requirements and user preferences.
+* Customization options for branding, user interface elements, and workflow configurations should be provided to meet diverse needs.
+
+
+
+10. Data Integrity:
+
+* Mechanisms should be in place to ensure the integrity and consistency of data stored within the platform, including validation checks, data backups, and transaction logging.
+* Data redundancy and failover strategies should be implemented to minimize the risk of data loss or corruption in the event of hardware or software failures.
+
 # constrains
 # Assumptions
 # Initial Project Plan 
