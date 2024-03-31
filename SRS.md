@@ -68,7 +68,8 @@ As an HR professional, the team utilizes the platform to organize and manage rec
 
  As a career advisor, the university utilizes the platform to promote internship programs, host virtual career fairs, and provide students with access to resume-building tools and career development resources. They track student engagement and monitor internship placements through the platform's analytics dashboard.
 
-#Functional Requirements 
+
+# Functional Requirements 
 
 
 1. User Authentication:
@@ -130,7 +131,7 @@ The platform can integrate with third-party tools and services for enhanced func
 Admins can customize branding and interface elements to align with organizational guidelines.
 
 
-#Quality Attributes 
-#constrains
-#Assumptions
-#Initial Project Plan 
+# Quality Attributes 
+# constrains
+# Assumptions
+# Initial Project Plan 
