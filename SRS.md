@@ -58,7 +58,7 @@ As an HR professional, the team utilizes the platform to organize and manage rec
 
 
 
-5.Candidate Skill Assessment and Screening:
+5. Candidate Skill Assessment and Screening:
 
  As an employer, the hiring team utilizes the platform to administer skill assessments, review candidate performance metrics, and identify top candidates based on their coding abilities. They use the platform's scoring and feedback features to make informed hiring decisions.
 
@@ -70,6 +70,64 @@ As an HR professional, the team utilizes the platform to organize and manage rec
 
 #Functional Requirements 
 
+
+1. User Authentication:
+
+Users can register and log in securely using email/password or social media accounts.
+
+
+
+2. Job Search and Filtering:
+
+Users can search for jobs using keywords, location, and filters like industry and salary range.
+
+
+
+3. Job Posting:
+
+Employers can create, edit, and delete job postings, specifying job details and requirements.
+
+
+
+4. Application Submission:
+
+Job seekers can apply to jobs by submitting their resumes and cover letters through the platform.
+
+
+
+5. Messaging:
+
+Users can communicate with each other through built-in messaging features for inquiries and updates.
+
+
+
+6.Event Management:
+
+Admins can organize and manage recruitment events, including registration and participation tracking.
+
+
+
+7. Assessment Tools:
+
+Employers can create and administer skill assessments to evaluate candidates' qualifications.
+
+
+
+8. Reporting:
+
+Admins have access to analytics dashboards for insights into platform usage and recruitment outcomes.
+
+
+
+9.Integration:
+
+The platform can integrate with third-party tools and services for enhanced functionality.
+
+
+
+10.Customization:
+
+Admins can customize branding and interface elements to align with organizational guidelines.
 
 
 #Quality Attributes 
