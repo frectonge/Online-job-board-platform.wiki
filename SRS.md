@@ -19,14 +19,14 @@ Small Business Owners: Small business owners leverage the platform to find quali
 
 
 
-3.Administrators:
+3. Administrators:
 
 Platform Administrators: Platform administrators oversee the overall functionality, security, and maintenance of the software. They manage user accounts, monitor system performance, and implement updates or enhancements to improve user experience.
 Customer Support Representatives: Customer support representatives provide assistance to users encountering technical issues, navigating the platform, or accessing additional features. They ensure a seamless user experience and address any inquiries or concerns promptly.
 
 
 
-4.Third-Party Partners:
+4. Third-Party Partners:
 
 Job Aggregators and Partners: Job aggregators and partners collaborate with the platform to integrate job listings from external sources, expand the pool of available opportunities, and enhance the platform's visibility within the job market.
 Educational Institutions and Career Centers: Educational institutions and career centers collaborate with the platform to provide students and alumni with access to internship programs, job fairs, and career development resources tailored to their academic backgrounds and career aspirations.
