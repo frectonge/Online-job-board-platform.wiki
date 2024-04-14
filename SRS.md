@@ -9,7 +9,7 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 * Individuals Seeking Employment: These users are actively searching for job opportunities that align with their skills, experience, and career goals. They utilize the platform to browse job listings, submit applications, and manage their professional profiles.
 Freelancers and Contractors: Freelancers and independent contractors leverage the platform to discover short-term projects, contract-based work, or freelance opportunities across various industries.
 
-* Students and Graduates: Students and recent graduates utilize the platform to kickstart their careers by exploring internships, entry-level positions, and career development resources tailored to their academic backgrounds.
+
 
 
 2. Employers:
@@ -25,7 +25,6 @@ HR Professionals: Human resources professionals rely on the platform to streamli
 
 * Platform Administrators: Platform administrators oversee the overall functionality, security, and maintenance of the software. They manage user accounts, monitor system performance, and implement updates or enhancements to improve user experience.
 
-* Customer Support Representatives: Customer support representatives provide assistance to users encountering technical issues, navigating the platform, or accessing additional features. They ensure a seamless user experience and address any inquiries or concerns promptly.
 
 
 
