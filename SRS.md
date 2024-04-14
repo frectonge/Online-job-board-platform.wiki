@@ -29,12 +29,6 @@ HR Professionals: Human resources professionals rely on the platform to streamli
 
 
 
-4. Third-Party Partners:
-
-* Job Aggregators and Partners: Job aggregators and partners collaborate with the platform to integrate job listings from external sources, expand the pool of available opportunities, and enhance the platform's visibility within the job market.
-
-* Educational Institutions and Career Centers: Educational institutions and career centers collaborate with the platform to provide students and alumni with access to internship programs, job fairs, and career development resources tailored to their academic backgrounds and career aspirations.
-
 
 # Use Cases
 1. Job Search and Application:
@@ -251,4 +245,3 @@ The platform is assumed to operate continuously, with mechanisms in place to add
 
 
 
-# Initial Project Plan 
