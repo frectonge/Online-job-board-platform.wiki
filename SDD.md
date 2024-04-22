@@ -1,6 +1,6 @@
 # 1. Introduction
 
-## 1.1. Purpose:
+## 1.1 Purpose:
 
 * Letting people sign in to look for jobs or post job listings.
 * Helping job seekers search for jobs and make resumes.
