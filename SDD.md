@@ -24,4 +24,20 @@ Let employers update job listings, add details, and set deadlines.
 *Communication:
 Facilitate communication between job seekers and employers about job opportunities.
 
+## 1.3 Overview:
+
+The Online Job Seeker Software is a platform designed to help people find jobs and employers hire suitable candidates. Here's a simple breakdown of what it does:
+
+> For Job Seekers:
+* You can log in and search for jobs by location, title, or keywords.
+* Make and edit your resume online.
+* Keep track of your job applications and their status.
+* Communicate with employers about job opportunities.
+
+> For Employers:
+* Create an account to post job listings.
+* Manage job applications and communicate with applicants.
+* Update job listings and set deadlines as needed.
+* The software aims to make the job search and hiring process easy and convenient for everyone involved.
+
 
