@@ -24,3 +24,13 @@ Let employers update job listings, add details, and set deadlines.
 *Communication:
 Facilitate communication between job seekers and employers about job opportunities.
 
+
+# 2. System Architecture 
+
+## 2.2 Overview :
+
+![Untitled](https://github.com/frectonge/Online-job-board-platform/assets/163130844/5ede5e0c-977e-4fa5-a4f9-00ffb02aba2c)
+
+## 
+
+
