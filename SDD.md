@@ -1,11 +1,10 @@
-# Introduction
+# 1. Introduction
 
-## Purpose
+## 1.1. Purpose:
 
-1. User Login:
-* People can sign in with their email and password.
-* Different things will show up depending on if they're looking for a job or posting one.
+* Letting people sign in to look for jobs or post job listings.
+* Helping job seekers search for jobs and make resumes.
+* Making it easy to keep track of job applications and manage them.
+* Allowing employers to post job openings, see who's applied, and talk to applicants.
+* Overall, the purpose of the Online Job Seeker Software is to make job hunting and hiring simpler for everyone involved.
 
-2. Job Search:
-* Job seekers can look for jobs using filters like location, job title, and keywords.
-* They can see a list of jobs that match what they're looking for.
