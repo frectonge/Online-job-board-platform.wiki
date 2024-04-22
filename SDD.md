@@ -18,19 +18,48 @@ Help job seekers find jobs by location, title, and keywords.
 * Application Tracking:
 Allow job seekers to track their job applications and employers to manage applicants.
 
-*Job Listing Management:
+* Job Listing Management:
 Let employers update job listings, add details, and set deadlines.
 
-*Communication:
+* Communication:
 Facilitate communication between job seekers and employers about job opportunities.
 
 
 # 2. System Architecture 
 
-## 2.2 Overview :
 
-![Untitled](https://github.com/frectonge/Online-job-board-platform/assets/163130844/5ede5e0c-977e-4fa5-a4f9-00ffb02aba2c)
 
-## 
+## 2.1 Architectural Design 
+
+High-Level Subsystems:
+
+ 1. User Management Subsystem:
+> * Responsible for managing user accounts, authentication, and authorization.
+> * Handles user registration, login, and profile management.
+
+
+ 2. Job Listing Subsystem:
+> * Manages job listings posted by employers.
+> * Allows job seekers to search, view, and apply for job listings.
+
+
+ 3. Resume Management Subsystem:
+> * Manages resumes submitted by job seekers.
+> * Enables job seekers to create, edit, and store their resumes.
+
+
+ 4. Application Processing Subsystem:
+> * Processes job applications submitted by job seekers.
+> * Tracks the status of applications and facilitates communication between employers and job seekers.
+
+![Untitled (2)](https://github.com/frectonge/Online-job-board-platform/assets/163130844/cf319070-9481-4717-a500-aa1852237336)
+
+
+
+## 2.2 Decomposition Description 
+
+
+
+
 
 
