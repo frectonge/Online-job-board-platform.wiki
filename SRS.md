@@ -135,6 +135,59 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 | **Flow of Activities** | 1. Admin navigates to the job postings management page. <br> 2. Admin selects the pending job posting to review. <br> 3. Admin evaluates the job details and requirements. <br> 4. Admin approves the posting if it meets the platform's guidelines. |
 | **Exceptions**      | If the job posting violates platform policies or contains inappropriate content, the admin may reject the posting or request modifications from the recruiter. |
 
+## Recruiter Use Cases
+
+### Sign Up
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Recruiter                                                                                      |
+| **Description**     | Allows recruiters to create a new account on the platform.                                       |
+| **Pre-condition**   | Recruiter is not registered on the platform.                                                    |
+| **Post-condition**  | Recruiter successfully registers and can log in with the created credentials.                   |
+| **Flow of Activities** | 1. Recruiter navigates to the sign-up page. <br> 2. Recruiter fills out the required information, such as username, email, and password. <br> 3. Recruiter submits the sign-up form. <br> 4. Platform verifies the submitted information and creates a new recruiter account. <br> 5. Recruiter receives a confirmation email or notification. |
+| **Exceptions**      | If the provided email is already registered, the platform notifies the recruiter to use a different email address. |
+
+### Sign In
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Recruiter                                                                                      |
+| **Description**     | Enables recruiters to log in to their existing accounts.                                         |
+| **Pre-condition**   | Recruiter is registered on the platform.                                                         |
+| **Post-condition**  | Recruiter successfully logs in and gains access to their account dashboard.                      |
+| **Flow of Activities** | 1. Recruiter navigates to the login page. <br> 2. Recruiter enters their credentials (username/email and password). <br> 3. Recruiter submits the login form. <br> 4. Platform verifies the credentials and grants access if they are correct. |
+| **Exceptions**      | If the provided credentials are incorrect, the platform displays an error message and prompts the recruiter to try again. |
+
+### Upload Job
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Recruiter                                                                                      |
+| **Description**     | Enables recruiters to upload job postings to the platform for review and publication by the admin. |
+| **Pre-condition**   | Recruiter is logged in to the platform.                                                         |
+| **Post-condition**  | Job posting is successfully uploaded and pending approval by the admin.                           |
+| **Flow of Activities** | 1. Recruiter navigates to the job posting creation page. <br> 2. Recruiter fills out the job details and requirements. <br> 3. Recruiter submits the job posting form. <br> 4. Platform validates the information and assigns a pending status to the posting. |
+| **Exceptions**      | If any required fields are missing or invalid, the platform displays error messages and prompts the recruiter to correct them. |
+
+### Edit Job
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Recruiter                                                                                      |
+| **Description**     | Allows recruiters to edit the details of their job postings, such as job descriptions and requirements. |
+| **Pre-condition**   | Recruiter has posted a job on the platform.                                                     |
+| **Post-condition**  | Job posting details are successfully updated.                                                   |
+| **Flow of Activities** | 1. Recruiter navigates to the job posting management page. <br> 2. Recruiter selects the job posting to edit. <br> 3. Recruiter modifies the job details and requirements. <br> 4. Recruiter submits the updated job posting form. <br> 5. Platform validates the changes and updates the posting accordingly. |
+| **Exceptions**      | If the job posting is already published or pending approval, the platform may restrict certain edits or require additional review. |
+
+### Delete Job
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Recruiter                                                                                      |
+| **Description**     | Enables recruiters to delete their job postings from the platform if they are no longer relevant or available. |
+| **Pre-condition**   | Recruiter has posted a job on the platform.                                                     |
+| **Post-condition**  | Job posting is successfully deleted from the platform.                                           |
+| **Flow of Activities** | 1. Recruiter navigates to the job posting management page. <br> 2. Recruiter selects the job posting to delete. <br> 3. Recruiter confirms the deletion action. <br> 4. Platform removes the job posting from the database. |
+| **Exceptions**      | If the job posting is already published or pending approval, the platform may require additional confirmation or restrict the deletion action. |
+
+
 # Functional Requirements 
 
 
