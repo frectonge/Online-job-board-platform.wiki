@@ -31,23 +31,23 @@ Facilitate communication between job seekers and employers about job opportuniti
 
 ## 2.1 Overview 
 
-> ### components : 
- > 1. Frontend Client:
+ ### components : 
+1. Frontend Client:
  >* This component represents the user interface of our platform, including web pages, forms, and interactive elements.
 
->2. Backend Server:
+2. Backend Server:
  >* The backend server component handles the core logic of our platform, including user authentication, job listing management, and communication with the database.
 
->3. Database:
+3. Database:
  >* The database component stores all the data related to users, job listings, applications, and other relevant information.
 
->4. External APIs:
+4. External APIs:
 > * Our platform interacts with various external APIs for additional functionalities such as authentication, location services, and third-party integrations.
 
->5. Notification Service:
+5. Notification Service:
 > * This component manages notifications to users, including email alerts, application status updates, and reminders.
 
->6. Admin Panel:
+6. Admin Panel:
  >* The admin panel component provides an interface for administrators to manage user accounts, review job applications, and moderate job postings.
 
 ***
