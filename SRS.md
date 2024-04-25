@@ -6,7 +6,6 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 # Actors / Roles
 1. User/Job Seeker:
 
-
 * The individuals looking for employment opportunities.
 
 * They create profiles, upload resumes, and browse job listings.
@@ -15,8 +14,7 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 
 
 
-2. Admin:
-
+2. Administrator :
 
 * The individuals responsible for managing and maintaining the job seeker platform.
 
@@ -27,7 +25,6 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 
 
 3. Recruiter/Employer:
-
 
 * The representatives of companies or organizations looking to hire talent.
 
