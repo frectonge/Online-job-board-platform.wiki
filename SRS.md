@@ -4,7 +4,7 @@ With the exponential growth of remote work and the globalization of industries, 
 For job seekers, our platform offers a gateway to a plethora of opportunities across diverse industries and geographical locations. From entry-level positions to executive roles, from freelance gigs to full-time employment, our comprehensive database ensures that every career aspiration finds its match.
 
 # Actors / Roles
-1. User/Job Seeker:
+## 1. User/Job Seeker:
 
 * The individuals looking for employment opportunities.
 
@@ -14,7 +14,7 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 
 
 
-2. Administrator :
+## 2. Administrator :
 
 * The individuals responsible for managing and maintaining the job seeker platform.
 
@@ -24,7 +24,7 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 
 
 
-3. Recruiter/Employer:
+## 3. Recruiter/Employer:
 
 * The representatives of companies or organizations looking to hire talent.
 
