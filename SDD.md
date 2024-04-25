@@ -29,37 +29,28 @@ Facilitate communication between job seekers and employers about job opportuniti
 
 
 
-## 2.1 Architectural Design 
+## 2.1 Overview 
 
-High-Level Subsystems:
+### components : 
+ 1. Frontend Client:
+ * This component represents the user interface of our platform, including web pages, forms, and interactive elements.
 
- 1. User Management Subsystem:
-> * Responsible for managing user accounts, authentication, and authorization.
-> * Handles user registration, login, and profile management.
+2. Backend Server:
+ * The backend server component handles the core logic of our platform, including user authentication, job listing management, and communication with the database.
 
+3. Database:
+ * The database component stores all the data related to users, job listings, applications, and other relevant information.
 
- 2. Job Listing Subsystem:
-> * Manages job listings posted by employers.
-> * Allows job seekers to search, view, and apply for job listings.
+4. External APIs:
+ * Our platform interacts with various external APIs for additional functionalities such as authentication, location services, and third-party integrations.
 
+5. Notification Service:
+ * This component manages notifications to users, including email alerts, application status updates, and reminders.
 
- 3. Resume Management Subsystem:
-> * Manages resumes submitted by job seekers.
-> * Enables job seekers to create, edit, and store their resumes.
+6. Admin Panel:
+ * The admin panel component provides an interface for administrators to manage user accounts, review job applications, and moderate job postings.
 
-
- 4. Application Processing Subsystem:
-> * Processes job applications submitted by job seekers.
-> * Tracks the status of applications and facilitates communication between employers and job seekers.
-
-![Untitled (2)](https://github.com/frectonge/Online-job-board-platform/assets/163130844/cf319070-9481-4717-a500-aa1852237336)
-
-
-
-## 2.2 Decomposition Description 
-
-
-
+![component Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/d5800a73-0d51-4308-9052-d91a3c6d2c03)
 
 
 
