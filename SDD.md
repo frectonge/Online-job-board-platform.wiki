@@ -75,10 +75,14 @@ Facilitate communication between job seekers and employers about job opportuniti
 
 ***
 
-## 3.1 design patterns
+## 3.1 design patterns : 
 
 A. Factory Method Pattern:
-* you could use the Factory Method pattern to create different types of users (e.g., Job Seekers, Recruiters) based on user input during the registration process.
+* We could use the Factory Method pattern to create different types of users (e.g., Job Seekers, Recruiters) based on user input during the registration process.
 
-B. 
+B. Observer Pattern : 
+* We could use the Observer pattern to notify users when new job listings matching their preferences are posted or when the status of their job applications changes.
+
+C. Strategy Pattern :
+* We  could use the Strategy pattern to implement different algorithms for searching job listings based on criteria such as keywords, location, or industry.
 
