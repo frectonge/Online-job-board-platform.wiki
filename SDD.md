@@ -106,3 +106,28 @@ C. Strategy Pattern :
 ### 2. DRY (Don't Repeat Yourself):
 
 >* The DRY principle states that every piece of knowledge must have a single, unambiguous, authoritative representation within a system. Duplication of code should be avoided by using abstraction, modularization, and code reuse techniques. This helps in reducing maintenance overhead and ensures consistency across the codebase.
+
+## 4. Data design 
+
+### 4.1 Database Schema 
+
+![database Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/037e769b-256a-448e-8289-19faa545f0ed)
+
+### 4.2 data flow diagrams 
+
+#### A. data flow diagram for job seekers : 
+
+
+![dfd seeker Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/def3d26e-2591-41b9-8288-9849ddd2a22f)
+
+#### B. data flow diagram for recruiters : 
+
+
+![dfd recruiter Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/b9b99a0a-c357-4844-a710-35348da7e993)
+
+#### c. data flow diagram for admins : 
+
+
+
+![dfd admin Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/f20ab879-7b4b-4d5d-97bf-bf8ccef8c044)
+
