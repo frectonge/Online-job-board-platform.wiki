@@ -40,6 +40,100 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 
 ![Use case](https://github.com/frectonge/Online-job-board-platform/assets/163130844/6709ac9b-01f4-4dad-8c4c-76e8a2a079f6)
 
+## User Use Cases
+
+### Sign Up
+| Use Case            | Description                                                                                 |
+|---------------------|---------------------------------------------------------------------------------------------|
+| **Actor**           | User                                                                                        |
+| **Description**     | Allows users to create a new account on the platform.                                       |
+| **Pre-condition**   | User is not registered on the platform.                                                     |
+| **Post-condition**  | User successfully registers and can log in with the created credentials.                   |
+| **Flow of Activities** | 1. User navigates to the sign-up page. <br> 2. User fills out the required information, such as username, email, and password. <br> 3. User submits the sign-up form. <br> 4. Platform verifies the submitted information and creates a new user account. <br> 5. User receives a confirmation email or notification. |
+| **Exceptions**      | If the provided email is already registered, the platform notifies the user to use a different email address. |
+
+### Sign In
+| Use Case            | Description                                                                                 |
+|---------------------|---------------------------------------------------------------------------------------------|
+| **Actor**           | User                                                                                        |
+| **Description**     | Enables users to log in to their existing accounts.                                         |
+| **Pre-condition**   | User is registered on the platform.                                                          |
+| **Post-condition**  | User successfully logs in and gains access to their account dashboard.                       |
+| **Flow of Activities** | 1. User navigates to the login page. <br> 2. User enters their credentials (username/email and password). <br> 3. User submits the login form. <br> 4. Platform verifies the credentials and grants access if they are correct. |
+| **Exceptions**      | If the provided credentials are incorrect, the platform displays an error message and prompts the user to try again. |
+
+### Create Profile
+| Use Case            | Description                                                                                 |
+|---------------------|---------------------------------------------------------------------------------------------|
+| **Actor**           | User                                                                                        |
+| **Description**     | Allows users to create their profiles, including uploading resumes and adding personal information. |
+| **Pre-condition**   | User is logged in to the platform.                                                           |
+| **Post-condition**  | User successfully creates and saves their profile details.                                   |
+| **Flow of Activities** | 1. User navigates to the profile creation page. <br> 2. User fills out the profile information fields. <br> 3. User uploads their resume and any additional documents. <br> 4. User submits the profile creation form. <br> 5. Platform validates the input and saves the profile details. |
+| **Exceptions**      | If any required fields are missing or invalid, the platform displays error messages and prompts the user to correct them. |
+
+### Search Jobs
+| Use Case            | Description                                                                                 |
+|---------------------|---------------------------------------------------------------------------------------------|
+| **Actor**           | User                                                                                        |
+| **Description**     | Allows users to search for job listings based on various criteria such as keywords and location. |
+| **Pre-condition**   | User is logged in to the platform.                                                           |
+| **Post-condition**  | User views the search results containing relevant job listings.                              |
+| **Flow of Activities** | 1. User navigates to the job search page. <br> 2. User enters keywords, selects location, and applies filters as needed. <br> 3. User submits the search query. <br> 4. Platform retrieves and displays the search results. |
+| **Exceptions**      | If no results are found matching the search criteria, the platform notifies the user accordingly. |
+
+### Apply for Job
+| Use Case            | Description                                                                                 |
+|---------------------|---------------------------------------------------------------------------------------------|
+| **Actor**           | User                                                                                        |
+| **Description**     | Enables users to apply for jobs by submitting their resumes and cover letters through the platform. |
+| **Pre-condition**   | User is logged in to the platform.                                                           |
+| **Post-condition**  | User successfully submits their application for the selected job.                             |
+| **Flow of Activities** | 1. User views the details of a job listing. <br> 2. User decides to apply for the job and clicks the "Apply Now" button. <br> 3. User uploads their resume and cover letter. <br> 4. User submits the application form. <br> 5. Platform sends a confirmation to the user and notifies the employer about the application. |
+| **Exceptions**      | If the user fails to upload the required documents, the platform prompts them to do so before submitting the application. |
+
+### View Application Status
+| Use Case            | Description                                                                                 |
+|---------------------|---------------------------------------------------------------------------------------------|
+| **Actor**           | User                                                                                        |
+| **Description**     | Allows users to view the status of their job applications, including whether they have been reviewed or accepted. |
+| **Pre-condition**   | User is logged in to the platform.                                                           |
+| **Post-condition**  | User views the current status of their job applications.                                      |
+| **Flow of Activities** | 1. User navigates to the application status page. <br> 2. User views the list of their submitted job applications. <br> 3. User clicks on a specific application to view its status. <br> 4. Platform displays the application status, such as "Submitted", "Under Review", or "Accepted". |
+| **Exceptions**      | If there are no applications submitted by the user, the platform notifies them that there is no application history. |
+
+
+## Admin Use Cases
+
+### Admin Login
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Admin                                                                                           |
+| **Description**     | Allows admins to log in to the administrative backend of the platform.                          |
+| **Pre-condition**   | Admin credentials are required to access the administrative backend.                             |
+| **Post-condition**  | Admin successfully logs in and gains access to the administrative dashboard.                     |
+| **Flow of Activities** | 1. Admin navigates to the login page. <br> 2. Admin enters their credentials (username/email and password). <br> 3. Admin submits the login form. <br> 4. Platform verifies the credentials and grants access if they are correct. |
+| **Exceptions**      | If the provided credentials are incorrect, the platform displays an error message and prompts the admin to try again. |
+
+### Approve User Job Application
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Admin                                                                                           |
+| **Description**     | Enables admins to review and approve job applications submitted by users.                         |
+| **Pre-condition**   | User has submitted a job application that requires admin approval.                                 |
+| **Post-condition**  | Admin reviews and approves the user's job application.                                             |
+| **Flow of Activities** | 1. Admin navigates to the job applications management page. <br> 2. Admin selects the pending application to review. <br> 3. Admin reviews the application details and qualifications. <br> 4. Admin approves the application if it meets the criteria. |
+| **Exceptions**      | If the application does not meet the criteria or requires further clarification, the admin may request additional information from the user or reject the application. |
+
+### Approve Recruiter Job Posting
+| Use Case            | Description                                                                                     |
+|---------------------|-------------------------------------------------------------------------------------------------|
+| **Actor**           | Admin                                                                                           |
+| **Description**     | Allows admins to review and approve job postings submitted by recruiters before they are published on the platform. |
+| **Pre-condition**   | Recruiter has submitted a job posting that requires admin approval.                                 |
+| **Post-condition**  | Admin reviews and approves the recruiter's job posting.                                             |
+| **Flow of Activities** | 1. Admin navigates to the job postings management page. <br> 2. Admin selects the pending job posting to review. <br> 3. Admin evaluates the job details and requirements. <br> 4. Admin approves the posting if it meets the platform's guidelines. |
+| **Exceptions**      | If the job posting violates platform policies or contains inappropriate content, the admin may reject the posting or request modifications from the recruiter. |
 
 # Functional Requirements 
 
