@@ -50,6 +50,8 @@ Facilitate communication between job seekers and employers about job opportuniti
 6. Admin Panel:
  * The admin panel component provides an interface for administrators to manage user accounts, review job applications, and moderate job postings.
 
+***
+
 ![component Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/d5800a73-0d51-4308-9052-d91a3c6d2c03)
 
 ## 2.2 Component 
@@ -57,7 +59,21 @@ Facilitate communication between job seekers and employers about job opportuniti
 
 ![Class Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/ea9befa6-db1c-47a6-9fcb-4a5b92074b76)
 
+***
+
 ## 2.3 interactions
 
 
 ![Sequence Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bde5f71b-75ed-4096-bfdc-43b23fb15de4)
+
+***
+
+# 3. design patterns and principles 
+
+## 3.1 design patterns
+
+A. Factory Method Pattern:
+* you could use the Factory Method pattern to create different types of users (e.g., Job Seekers, Recruiters) based on user input during the registration process.
+
+B. 
+
