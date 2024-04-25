@@ -87,19 +87,19 @@ C. Strategy Pattern :
 * We  could use the Strategy pattern to implement different algorithms for searching job listings based on criteria such as keywords, location, or industry.
 
 ## 3.2 principles :- 
-### 1. SOLID Principles:> 
+### 1. SOLID Principles:
 
-* Single Responsibility Principle (SRP): Each class should have only one reason to change, meaning it should have only one responsibility.
-
-
-* Open/Closed Principle (OCP): Software entities (classes, modules, functions, etc.) should be open for extension but closed for modification. This allows for adding new functionality without modifying existing code.
+> * Single Responsibility Principle (SRP): Each class should have only one reason to change, meaning it should have only one responsibility.
 
 
-* Liskov Substitution Principle (LSP): Objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program.
+> * Open/Closed Principle (OCP): Software entities (classes, modules, functions, etc.) should be open for extension but closed for modification. This allows for adding new functionality without modifying existing code.
 
 
-* Interface Segregation Principle (ISP): Clients should not be forced to depend on interfaces they do not use. This principle encourages the creation of smaller, more focused interfaces.
+> * Liskov Substitution Principle (LSP): Objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program.
 
 
-* Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. Additionally, abstractions should not depend on details; details should depend on abstractions.
+> * Interface Segregation Principle (ISP): Clients should not be forced to depend on interfaces they do not use. This principle encourages the creation of smaller, more focused interfaces.
+
+
+> * Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. Additionally, abstractions should not depend on details; details should depend on abstractions.
 
