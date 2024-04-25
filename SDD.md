@@ -88,9 +88,18 @@ C. Strategy Pattern :
 
 ## 3.2 principles :- 
 ### 1. SOLID Principles:
-#### 1. Single Responsibility Principle (SRP): Each class should have only one reason to change, meaning it should have only one responsibility.
-#### 2. Open/Closed Principle (OCP): Software entities (classes, modules, functions, etc.) should be open for extension but closed for modification. This allows for adding new functionality without modifying existing code.
-#### 3. Liskov Substitution Principle (LSP): Objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program.
-#### 4. Interface Segregation Principle (ISP): Clients should not be forced to depend on interfaces they do not use. This principle encourages the creation of smaller, more focused interfaces.
-#### 5. Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. Additionally, abstractions should not depend on details; details should depend on abstractions.
+
+ 1. Single Responsibility Principle (SRP): Each class should have only one reason to change, meaning it should have only one responsibility.
+
+
+ 2. Open/Closed Principle (OCP): Software entities (classes, modules, functions, etc.) should be open for extension but closed for modification. This allows for adding new functionality without modifying existing code.
+
+
+ 3. Liskov Substitution Principle (LSP): Objects of a superclass should be replaceable with objects of its subclasses without affecting the correctness of the program.
+
+
+ 4. Interface Segregation Principle (ISP): Clients should not be forced to depend on interfaces they do not use. This principle encourages the creation of smaller, more focused interfaces.
+
+
+ 5. Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. Additionally, abstractions should not depend on details; details should depend on abstractions.
 
