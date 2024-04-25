@@ -31,11 +31,11 @@ Facilitate communication between job seekers and employers about job opportuniti
 
 ## 2.1 Overview 
 
-< ### components : 
- <1. Frontend Client:
- <* This component represents the user interface of our platform, including web pages, forms, and interactive elements.
+> ### components : 
+ > 1. Frontend Client:
+ >* This component represents the user interface of our platform, including web pages, forms, and interactive elements.
 
-<2. Backend Server:
+>2. Backend Server:
  <* The backend server component handles the core logic of our platform, including user authentication, job listing management, and communication with the database.
 
 <3. Database:
