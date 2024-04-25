@@ -38,7 +38,8 @@ For job seekers, our platform offers a gateway to a plethora of opportunities ac
 
 # Use Cases
 
-![Use case](https://github.com/frectonge/Online-job-board-platform/assets/163130844/6709ac9b-01f4-4dad-8c4c-76e8a2a079f6)
+![use case Diagram final  drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/b50af753-2035-47d0-ae6b-863eea55fc15)
+
 
 ## User Use Cases
 
