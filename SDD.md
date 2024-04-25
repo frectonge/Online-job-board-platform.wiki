@@ -125,7 +125,7 @@ C. Strategy Pattern :
 
 ![dfd recruiter Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/b9b99a0a-c357-4844-a710-35348da7e993)
 
-#### c. data flow diagram for admins : 
+#### C. data flow diagram for admins : 
 
 
 
