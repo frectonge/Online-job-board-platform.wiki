@@ -57,4 +57,7 @@ Facilitate communication between job seekers and employers about job opportuniti
 
 ![Class Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/ea9befa6-db1c-47a6-9fcb-4a5b92074b76)
 
+## 2.3 interactions
 
+
+![Sequence Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bde5f71b-75ed-4096-bfdc-43b23fb15de4)
