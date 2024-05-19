@@ -130,5 +130,26 @@ C. Strategy Pattern :
 ![profile ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/e9fa8116-2ebc-4cdd-8ca6-4001d7e82294)
 
 
+# 6. Dependencies
+## Software Dependencies:- 
 
+*  Web Server: Apache .
+* Database: MySQL.
+* Backend Framework: Node.js .
+* Frontend Framework: React.
+* Authentication: OAuth .
+* Version Control: Git.
+* CI/CD Tools: GitHub Actions .
+* Testing Frameworks: JUnit .
+
+
+##  Hardware Dependencies :- 
+
+* Development Machines: Computers for developers with adequate specifications.
+* Server Infrastructure: Cloud hosting on AWS.
+
+
+## Network Dependencies
+* Internet Connectivity: Stable internet connection.
+* DNS Service: Domain name management.
 
