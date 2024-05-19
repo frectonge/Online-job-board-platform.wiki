@@ -113,21 +113,22 @@ C. Strategy Pattern :
 
 ![database Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/037e769b-256a-448e-8289-19faa545f0ed)
 
-### 4.2 data flow diagrams 
 
-#### A. data flow diagram for job seekers : 
+# 5. UI design 
+
+## 5.1 wireframe 
+![wireframe ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/f65f3455-10a3-41ef-826b-64c71e6a5a1f)
+
+## 5.2 navigation 
+
+## 5.3 UI 
+
+![sign in-sign up ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/de6fdc4b-c838-4eba-874c-7126b7350b74)
+![home-job des](https://github.com/frectonge/Online-job-board-platform/assets/163130844/10df2783-e15b-4748-a423-1a81bf16170d)
+![search](https://github.com/frectonge/Online-job-board-platform/assets/163130844/512ed501-7c32-4f00-aff8-f48b1b9dea7c)
+![post-job](https://github.com/frectonge/Online-job-board-platform/assets/163130844/a90862bb-7256-4913-8720-d29ee2845997)
+![profile ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/e9fa8116-2ebc-4cdd-8ca6-4001d7e82294)
 
 
-![dfd seeker Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/def3d26e-2591-41b9-8288-9849ddd2a22f)
 
-#### B. data flow diagram for recruiters : 
-
-
-![dfd recruiter Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/b9b99a0a-c357-4844-a710-35348da7e993)
-
-#### C. data flow diagram for admins : 
-
-
-
-![dfd admin Diagram drawio](https://github.com/frectonge/Online-job-board-platform/assets/163130844/f20ab879-7b4b-4d5d-97bf-bf8ccef8c044)
 
