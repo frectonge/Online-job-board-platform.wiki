@@ -15,10 +15,10 @@ The purpose of this user guide is to provide comprehensive guidance on using our
 
 This user guide is intended for:
 
-Job seekers searching for employment opportunities.
-Recruiters posting job listings and managing applications.
-Administrators overseeing and maintaining the platform.
-No specific prerequisites are required to use the software. However, basic computer literacy and internet access are recommended.
+* Job seekers searching for employment opportunities.
+* Recruiters posting job listings and managing applications.
+* Administrators overseeing and maintaining the platform.
+* No specific prerequisites are required to use the software. However, basic computer literacy and internet access are recommended.
 
 ***
 
@@ -26,7 +26,7 @@ No specific prerequisites are required to use the software. However, basic compu
 # User Interface Overview
 
 ## Description of Main Interface Elements:
-The main interface consists of the following elements:
+
 
 1. Navigation menu: Provides access to different sections of the platform.
 2. Search bar: Allows users to search for specific job listings.
@@ -51,7 +51,6 @@ The main interface consists of the following elements:
 
 
 ## Step-by-Step Guides for Using Specific Functions:
-Detailed step-by-step guides are available within the platform's help section or knowledge base for using specific functions.
 
 
 ***
@@ -74,10 +73,13 @@ Users can export or save data by downloading reports or exporting application de
 
 ## Common Issues and Solutions:
 
-Common issues such as login problems, search errors, or application submission issues are addressed in the troubleshooting section along with their respective solutions.
+### Common issues such as:- 
+* login problems
+* search errors
+* application submission issues are addressed in the troubleshooting section along with their respective solutions.
 
 ## Frequently Asked Questions and Answers:
-The FAQs section covers frequently asked questions regarding account management, job search, application status, and other relevant topics.
+The FAQs section covers frequently asked questions regarding account management, job search, application status.
 
 
 ***
