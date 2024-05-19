@@ -1,28 +1,27 @@
 # 1. Introduction
 
 ## 1.1 Purpose:
-* Letting people sign in to look for jobs or post job listings.
-* Helping job seekers search for jobs and make resumes.
-* Making it easy to keep track of job applications and manage them.
-* Allowing employers to post job openings, see who's applied, and talk to applicants.
-* Overall, the purpose of the Online Job Seeker Software is to make job hunting and hiring simpler for everyone involved.
+
+
+1. Guidance for Developers: Offers clear instructions for developing the system’s architecture and components.
+2. Consistency: Ensures a standardized approach to development.
+3. Collaboration: Facilitates teamwork by providing a common reference.
+4. Maintenance and Scalability: Aids future updates and scalability.
+5. Stakeholder Communication: Communicates the technical plan to all stakeholders.
+
+
+---
 
 ## 1.2 Scope: 
 
-* User Access:
-Let users log in based on whether they're looking for a job or hiring.
-
-* Job Search:
-Help job seekers find jobs by location, title, and keywords.
-
-* Application Tracking:
-Allow job seekers to track their job applications and employers to manage applicants.
-
-* Job Listing Management:
-Let employers update job listings, add details, and set deadlines.
-
-* Communication:
-Facilitate communication between job seekers and employers about job opportunities.
+1. System Architecture: Structure and major components.
+2. Component Design: Individual components and their interactions.
+3. Data Models: Database schema and relationships.
+4. User Interface Design: Wireframes and interface elements.
+5. Integration: Third-party services and API integrations.
+6. Security: Measures to protect user data.
+7. Performance: Strategies for performance and scalability.
+8. Error Handling: Mechanisms for managing errors.
 
 
 # 2. System Architecture 
