@@ -149,13 +149,59 @@ Users can export or save data by downloading reports or exporting application de
 
 ## Common Issues and Solutions:
 
-### Common issues such as:- 
-* login problems
-* search errors
-* application submission issues are addressed in the troubleshooting section along with their respective solutions.
+### 1. Login Problems
+* > Issue: Unable to log in to the platform.
+
+Solutions:
+
+* Verify Email/Password: Double-check that you are entering the correct email address and password. Passwords are case-sensitive.
+* Reset Password: If you’ve forgotten your password, click on the "Forgot Password" link on the login page and follow the instructions to reset it.
+
+
+### 2. Search Errors
+* > Issue: Problems with searching for jobs.
+
+Solutions:
+
+*Check Search Criteria: Simplify your search criteria. Use broader terms or fewer filters to increase the number of search results.
+*Network Check: Ensure that you have a stable internet connection. Try refreshing the page or performing the search again.
+
+### 3. Application Submission Issues
+* > Issue: Unable to submit a job application.
+
+Solutions:
+
+* Complete All Fields: Ensure that all required fields in the application form are filled out correctly. Look for any error messages that indicate missing or incorrect information.
+* Check File Formats: Ensure that the resume and cover letter files are in the accepted formats (e.g., PDF, DOCX) and do not exceed the maximum file size limit.
 
 ## Frequently Asked Questions and Answers:
-The FAQs section covers frequently asked questions regarding account management, job search, application status.
+1. How do I create an account on the platform?
+
+Answer: To create an account, click on the "Sign Up" button on the homepage. Fill in the required information, including your email address and password, and follow the prompts to complete the registration process. Make sure to verify your email address by clicking the verification link sent to your email.
+
+2. I forgot my password. How can I reset it?
+
+Answer: If you’ve forgotten your password, click on the "Forgot Password" link on the login page. Enter your registered email address, and you will receive an email with instructions to reset your password.
+
+
+3. How do I update my profile information?
+
+Answer: To update your profile information, click on your profile picture in the header to access your profile page. From there, you can edit your personal details, upload a new resume, and update any other relevant information.
+
+
+4. How do I search for jobs?
+
+Answer: To search for jobs, use the "Find Your Job" section on the homepage. Enter keywords related to the job title, skills, or company, and specify the location. You can also use filters to narrow down your search results. Click the search button to see the job listings that match your criteria.
+
+
+5. How can I apply for a job?
+
+Answer: Once you find a job you’re interested in, click on the job listing to view the details. Click the "Apply" button and follow the prompts to submit your application, including uploading your resume and cover letter if required.
+
+
+6. How do I post a job as a recruiter?
+
+Answer: As a recruiter, click on the "Add Post" icon in the footer. Fill in the job details and requirements, and click "Submit" to post the job. Your job posting will be reviewed by an admin before it becomes publicly visible.
 
 
 ***
