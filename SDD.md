@@ -112,18 +112,19 @@ C. Strategy Pattern :
 
 # 5. UI design 
 
-## 5.1 wireframe 
-![wireframe ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/f65f3455-10a3-41ef-826b-64c71e6a5a1f)
 
-## 5.2 navigation 
 
-## 5.3 UI 
+## 5.1 wireframe and navigation 
+![WhatsApp Image 2024-05-20 at 9 18 15 PM](https://github.com/frectonge/Online-job-board-platform/assets/163130844/896bc1fe-023b-455f-962b-b9db85fa82c9)
 
-![sign in-sign up ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/de6fdc4b-c838-4eba-874c-7126b7350b74)
-![home-job des](https://github.com/frectonge/Online-job-board-platform/assets/163130844/10df2783-e15b-4748-a423-1a81bf16170d)
-![search](https://github.com/frectonge/Online-job-board-platform/assets/163130844/512ed501-7c32-4f00-aff8-f48b1b9dea7c)
-![post-job](https://github.com/frectonge/Online-job-board-platform/assets/163130844/a90862bb-7256-4913-8720-d29ee2845997)
-![profile ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/e9fa8116-2ebc-4cdd-8ca6-4001d7e82294)
+## 5.2 UI 
+
+
+![seatch2](https://github.com/frectonge/Online-job-board-platform/assets/163130844/920c89e7-6d0e-482e-b7b5-653f6326dff2)
+![profile ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/4c678585-3ef0-4872-9e97-7decfae0139c)
+![login](https://github.com/frectonge/Online-job-board-platform/assets/163130844/51835ea4-b81c-41c6-b765-1c0e60c0490e)
+![home](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bd248c3a-6dce-48e8-a374-e3358db01a20)
+![search](https://github.com/frectonge/Online-job-board-platform/assets/163130844/f21f9691-b700-434f-bece-93fd82bc7e66)
 
 
 # 6. Dependencies
