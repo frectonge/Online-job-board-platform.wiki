@@ -30,7 +30,7 @@ This user guide is intended for:
 # User Interface Overview
 
 ## Description of Main Interface Elements:
-
+![main page](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bee268be-b02e-453c-b159-5c9b41572832)
 
 1. Navigation menu: Provides access to different sections of the platform.
 2. Search bar: Allows users to search for specific job listings.
