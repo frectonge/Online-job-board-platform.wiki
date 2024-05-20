@@ -32,15 +32,62 @@ This user guide is intended for:
 ## Description of Main Interface Elements:
 ![main page](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bee268be-b02e-453c-b159-5c9b41572832)
 
-1. Navigation menu: Provides access to different sections of the platform.
-2. Search bar: Allows users to search for specific job listings.
-3. Job listings: Displayed in a list format, showing title, company, location, and other details.
-4. Profile section: Enables users to view and update their profiles.
-5. Application status: Indicates the status of job applications (e.g., pending, accepted, rejected).
+### 1. Header
+* > Profile Picture: Located at the top right corner, the profile picture serves as a link to the user's profile, providing access to account settings, profile information, and logout options.
+
+
+### 2. Footer
+*  Home Icon: Takes users back to the homepage.
+* Discover Icon: Leads to a page where users can explore job listings, companies, and career resources.
+* Add Post Icon: Allows recruiters to add new job postings and job seekers to post their resumes or career-related content.
+* Messages Icon: Directs users to their messaging inbox to communicate with recruiters or job seekers.
+* Saved Jobs Icon: Provides quick access to the list of jobs the user has saved for future reference.
+
+### 3. Homepage
+ 
+
+Hero Section:
+* Welcome Message: "explore beautiful work picked for you .!" - a welcoming message to greet users.
+* Find Your Job: A call-to-action button or search bar encouraging users to start their job search.
+
+
+Recent Jobs Section:
+* Latest Jobs: Displays the most recent job postings, with details like job title, company name, and location.
 
 ## Explanation of Menus, Buttons, Icons, and Other Interactive Components:
 
+### 1. Header:-
 
+* Profile Picture: Located at the top right corner, this icon represents the user’s profile. Clicking on the profile picture takes the user to their profile page, where they can view and update personal details, upload resumes, manage applications, and adjust account settings.
+
+
+### 2. Body:-
+Find Your Job Section:
+
+*Welcome Message: "explore beautiful work picked for you !" - This welcoming message greets the user and encourages them to start their job search.
+*Search Bar/Button: This feature enables users to enter keywords related to job titles, skills, or companies, and specify a location to search for job listings.
+* Clicking the search button will display the search results based on the entered criteria.
+
+
+Recent Jobs Section:
+
+* Latest Jobs: Displays a list of the most recent job postings. Each job listing includes the job title, company name, location, and a brief description. 
+ Users can click on individual job listings to view detailed information about the job and apply if interested.
+
+
+3. Footer
+* Home Icon: Takes users back to the homepage. This is useful for quickly navigating back to the main page of the platform.
+* Discover Icon: Leads to a page where users can explore job listings, companies, and career resources. This section helps users discover new opportunities and gain insights into different industries.
+* Add Post Icon: Allows recruiters to add new job postings and job seekers to post their resumes or career-related content. This feature facilitates content creation and job posting directly from the platform.
+* Messages Icon: Directs users to their messaging inbox. This feature enables communication between job seekers and recruiters, allowing for inquiries, interview scheduling, and updates.
+* Saved Jobs Icon: Provides quick access to the list of jobs the user has saved for future reference. Users can review these jobs later and decide whether to apply.
+
+
+
+Interactive Components
+* Job Listings: Clicking on a job listing in the Recent Jobs Section or search results opens the Job Details Page, where users can view detailed information about the job, the company, and how to apply.
+* Apply Button: Found on the Job Details Page, this button allows users to submit their applications for the job directly through the platform.
+*Save Job: An option on each job listing and job details page that lets users save the job to their Saved Jobs list for later reference.
 ***
 
 # Features and Functionality: 
