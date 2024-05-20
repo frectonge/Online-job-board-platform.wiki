@@ -124,6 +124,5 @@ Links to online resources, forums, or community support groups are provided for 
 # Glossary:
 
 ## Definitions of Key Terms and Acronyms Used in the User Guide:
-A glossary containing definitions of key terms and acronyms used throughout the user guide is included for reference.
 
-This user guide aims to empower users with the knowledge and resources needed to make the most out of our Job Seeker Platform. If you have any further questions or require assistance, please don't hesitate to contact our support team. Happy job hunting!
+There is no key terms used in this user guide 
