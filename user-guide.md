@@ -62,8 +62,31 @@ This user guide is intended for:
 2. Navigate to the Job Search Page.
  * > Click on "Job Search" from the menu options.
 3. Enter Job Search Criteria
- * > On the job search page, you will see various fields to enter your search criteria such as : 
+ * > On the job search page, you will see various fields to enter your search criteria such as : Keywords , Location.
+4. Browse Job Listings 
+ * > Review the list of job postings that match your search criteria.
+ * > Click on a job title to view the full job description, requirements, and details.
 
+### Step-by-Step Guide for saving or Apply for Jobs :-
+
+1. If you are interested in a job, you can either save it for later or apply immediately.
+
+* > Save Job: Click the "Save" button to add the job to your saved jobs list.
+* > Apply Now: Click the "Apply Now" button to start the application process.
+
+
+### Step-by-Step Guide for tracking Application Status
+1.  Go to your profile by clicking on your user icon or name in the top navigation bar.
+2. Navigate to the "Applications" section to view the status of your submitted applications.
+* > Your applications will show statuses such as "Submitted", "In Review", "Interview Scheduled", or "Accepted".
+
+
+
+
+  
+Step 1: Go to your profile by clicking on your user icon or name in the top navigation bar.
+Step 2: Navigate to the "Applications" section to view the status of your submitted applications.
+Statuses: Your applications will show statuses such as "Submitted", "In Review", "Interview Scheduled", or "Accepted".
 
 ***
 
