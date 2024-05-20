@@ -119,12 +119,11 @@ C. Strategy Pattern :
 
 ## 5.2 UI 
 
-
-![seatch2](https://github.com/frectonge/Online-job-board-platform/assets/163130844/920c89e7-6d0e-482e-b7b5-653f6326dff2)
-![profile ](https://github.com/frectonge/Online-job-board-platform/assets/163130844/4c678585-3ef0-4872-9e97-7decfae0139c)
-![login](https://github.com/frectonge/Online-job-board-platform/assets/163130844/51835ea4-b81c-41c6-b765-1c0e60c0490e)
-![home](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bd248c3a-6dce-48e8-a374-e3358db01a20)
-![search](https://github.com/frectonge/Online-job-board-platform/assets/163130844/f21f9691-b700-434f-bece-93fd82bc7e66)
+![login](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bc1ad02a-8611-4561-857e-d78fb710d3ec)
+![home](https://github.com/frectonge/Online-job-board-platform/assets/163130844/58ed21ff-e452-4265-b75d-ff886e809691)
+![search](https://github.com/frectonge/Online-job-board-platform/assets/163130844/98f36833-6ecd-4b44-bcc2-be7607a62876)
+![search](https://github.com/frectonge/Online-job-board-platform/assets/163130844/09da8175-aa44-47c8-8b92-14513a9b00a9)
+![profile](https://github.com/frectonge/Online-job-board-platform/assets/163130844/b5a4e375-9ce9-4eeb-8057-fa7b6a6c2626)
 
 
 # 6. Dependencies
