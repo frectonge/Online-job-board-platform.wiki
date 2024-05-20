@@ -51,7 +51,7 @@ This user guide is intended for:
 2. Application Submission: Allows users to apply for jobs by submitting their resumes and cover letters.
 3. Profile Management: Enables users to create, update, and manage their profiles, including personal information and preferences.
 4. Job Posting: Recruiters can create, edit, and delete job postings, specifying job details and requirements.
-5. Application Management: Administrators can review and manage job applications, including approving or rejecting them.
+
 
 
 ## Step-by-Step Guides for Using Specific Functions:
