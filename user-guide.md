@@ -30,7 +30,7 @@ This user guide is intended for:
 # User Interface Overview
 
 ## Description of Main Interface Elements:
-![main page](https://github.com/frectonge/Online-job-board-platform/assets/163130844/bee268be-b02e-453c-b159-5c9b41572832)
+![homeeeeeeeeeeeeeeeewew3eeweeeee](https://github.com/frectonge/Online-job-board-platform/assets/163130844/02eabbf2-541b-4bcc-aeef-e07a2129dab1)
 
 ### 1. Header
 * > Profile Picture: Located at the top right corner, the profile picture serves as a link to the user's profile, providing access to account settings, profile information, and logout options.
