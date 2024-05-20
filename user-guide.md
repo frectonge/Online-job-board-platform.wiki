@@ -2,7 +2,7 @@
 
 ## Overview:
  
-Welcome to the User Guide for our Job Seeker Platform! This guide is designed to help you navigate and make the most out of our software, whether you are a job seeker, recruiter, or administrator. It provides an overview of the software, its purpose, target audience, and prerequisites . 
+Welcome to the User Guide for our Job Seeker Platform! This guide is designed to help you navigate and make the most out of our software, whether you are a job seeker, or a recruiter. It provides an overview of the software, its purpose, target audience, and prerequisites . 
 
 
 ## Purpose of the User Guide:
@@ -15,8 +15,13 @@ The purpose of this user guide is to provide comprehensive guidance on using our
 
 This user guide is intended for:
 
-* Job seekers searching for employment opportunities.
-* Recruiters posting job listings and managing applications.
+1. Job seekers searching for employment opportunities.
+
+2. Recruiters posting job listings and managing applications.
+
+
+***
+
 * No specific prerequisites are required to use the software. However, basic computer literacy and internet access are needed.
 
 ***
@@ -119,7 +124,7 @@ Users can contact customer support via email, phone, or live chat for assistance
 Links to online resources, forums, or community support groups are provided for additional assistance and collaboration.
 
 
-***
+
 
 # Glossary:
 
