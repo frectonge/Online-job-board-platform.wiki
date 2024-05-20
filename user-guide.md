@@ -17,8 +17,7 @@ This user guide is intended for:
 
 * Job seekers searching for employment opportunities.
 * Recruiters posting job listings and managing applications.
-* Administrators overseeing and maintaining the platform.
-* No specific prerequisites are required to use the software. However, basic computer literacy and internet access are recommended.
+* No specific prerequisites are required to use the software. However, basic computer literacy and internet access are needed.
 
 ***
 
