@@ -82,12 +82,6 @@ This user guide is intended for:
 
 
 
-
-  
-Step 1: Go to your profile by clicking on your user icon or name in the top navigation bar.
-Step 2: Navigate to the "Applications" section to view the status of your submitted applications.
-Statuses: Your applications will show statuses such as "Submitted", "In Review", "Interview Scheduled", or "Accepted".
-
 ***
 
 # Data Input and Output:
