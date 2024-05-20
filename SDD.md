@@ -102,9 +102,6 @@ C. Strategy Pattern :
 
 > * Dependency Inversion Principle (DIP): High-level modules should not depend on low-level modules. Both should depend on abstractions. Additionally, abstractions should not depend on details; details should depend on abstractions.
 
-### 2. DRY (Don't Repeat Yourself):
-
->* The DRY principle states that every piece of knowledge must have a single, unambiguous, authoritative representation within a system. Duplication of code should be avoided by using abstraction, modularization, and code reuse techniques. This helps in reducing maintenance overhead and ensures consistency across the codebase.
 
 ## 4. Data design 
 
