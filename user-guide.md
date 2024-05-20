@@ -56,6 +56,14 @@ This user guide is intended for:
 
 ## Step-by-Step Guides for Using Specific Functions:
 
+### Step-by-Step Guide for Using Job Search :- 
+
+1. Log In to Your Account.
+2. Navigate to the Job Search Page.
+ * > Click on "Job Search" from the menu options.
+3. Enter Job Search Criteria
+ * > On the job search page, you will see various fields to enter your search criteria such as : 
+
 
 ***
 
